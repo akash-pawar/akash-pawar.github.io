@@ -1,0 +1,329 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Akash Pawar — Resume</title>
+  <link rel="icon" type="image/svg+xml" href="favicon.svg" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Space+Grotesk:wght@600;700&display=swap"
+    rel="stylesheet"
+  />
+  <style>
+    :root {
+      --bg: #f8fafc;
+      --paper: #ffffff;
+      --text: #0f172a;
+      --muted: #475569;
+      --accent: #0e7490;
+      --border: #e2e8f0;
+    }
+
+    * { box-sizing: border-box; }
+
+    body {
+      margin: 0;
+      background: var(--bg);
+      color: var(--text);
+      font-family: -apple-system, BlinkMacSystemFont, 'SF Pro Text', 'Inter', sans-serif;
+      line-height: 1.55;
+      padding: 28px 16px 56px;
+    }
+
+    .toolbar {
+      max-width: 860px;
+      margin: 0 auto 18px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+    }
+
+    .toolbar a,
+    .toolbar button {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      padding: 8px 15px;
+      border-radius: 8px;
+      font-size: 0.88rem;
+      font-weight: 500;
+      text-decoration: none;
+      cursor: pointer;
+    }
+
+    .btn-back {
+      background: #ffffff;
+      color: var(--text);
+      border: 1px solid var(--border);
+    }
+
+    .btn-print {
+      background: var(--text);
+      color: #ffffff;
+      border: 1px solid var(--text);
+    }
+
+    .paper {
+      max-width: 860px;
+      margin: 0 auto;
+      background: var(--paper);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      padding: 40px 44px;
+      box-shadow: 0 10px 30px rgba(15, 23, 42, 0.05);
+    }
+
+    header h1 {
+      font-family: 'Space Grotesk', sans-serif;
+      font-size: 2rem;
+      margin: 0;
+      letter-spacing: -0.02em;
+    }
+
+    .subtitle {
+      font-size: 1.05rem;
+      font-weight: 600;
+      color: var(--accent);
+      margin-top: 2px;
+    }
+
+    .contact-row {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 14px;
+      margin-top: 12px;
+      font-size: 0.88rem;
+      color: var(--muted);
+    }
+
+    .contact-row a {
+      color: var(--accent);
+      text-decoration: none;
+    }
+
+    .contact-row a:hover {
+      text-decoration: underline;
+    }
+
+    section {
+      margin-top: 24px;
+      padding-top: 18px;
+      border-top: 1px solid var(--border);
+    }
+
+    h2 {
+      font-family: 'Space Grotesk', sans-serif;
+      font-size: 0.95rem;
+      text-transform: uppercase;
+      letter-spacing: 0.08em;
+      color: var(--accent);
+      margin: 0 0 12px;
+    }
+
+    p {
+      margin: 0;
+      font-size: 0.94rem;
+      color: #1e293b;
+    }
+
+    .job {
+      margin-bottom: 18px;
+    }
+
+    .job:last-child {
+      margin-bottom: 0;
+    }
+
+    .job-head {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      align-items: baseline;
+      gap: 8px;
+      margin-bottom: 6px;
+    }
+
+    .job-title {
+      font-weight: 700;
+      font-size: 0.98rem;
+    }
+
+    .job-meta {
+      font-size: 0.85rem;
+      color: var(--muted);
+    }
+
+    ul {
+      margin: 0;
+      padding-left: 18px;
+      font-size: 0.91rem;
+      color: #1e293b;
+    }
+
+    li {
+      margin-bottom: 4px;
+    }
+
+    .skills-list li {
+      margin-bottom: 6px;
+    }
+
+    @media print {
+      body {
+        background: #fff;
+        padding: 0;
+      }
+
+      .toolbar {
+        display: none;
+      }
+
+      .paper {
+        border: none;
+        box-shadow: none;
+        padding: 0;
+        max-width: 100%;
+      }
+    }
+
+    @media (max-width: 640px) {
+      .paper {
+        padding: 24px 20px;
+      }
+    }
+  </style>
+</head>
+<body>
+  <div class="toolbar">
+    <a class="btn-back" href="index.html">← Back to Portfolio</a>
+    <button class="btn-print" type="button" onclick="window.print()">Print / Save PDF</button>
+  </div>
+
+  <main class="paper">
+    <header>
+      <h1>AKASH PAWAR</h1>
+      <div class="subtitle">Product Security Engineer</div>
+      <div class="contact-row">
+        <span>Email: <a href="mailto:mailakashpawar@gmail.com">mailakashpawar@gmail.com</a></span>
+        <span>•</span>
+        <span>GitHub: <a href="https://github.com/akash-pawar" target="_blank" rel="noopener noreferrer">github.com/akash-pawar</a></span>
+        <span>•</span>
+        <span>LinkedIn: <a href="https://www.linkedin.com/in/akashpawar/" target="_blank" rel="noopener noreferrer">linkedin.com/in/akashpawar</a></span>
+        <span>•</span>
+        <span>Medium: <a href="https://medium.com/@0xveera" target="_blank" rel="noopener noreferrer">@0xveera</a></span>
+        <span>•</span>
+        <span>X: <a href="https://twitter.com/0xVeera" target="_blank" rel="noopener noreferrer">@0xVeera</a></span>
+      </div>
+    </header>
+
+    <section>
+      <h2>Professional Summary</h2>
+      <p>
+        Product Security Engineer with 6+ years of experience securing enterprise products, cloud/SaaS
+        environments, and AI systems. Skilled in threat modeling, security architecture reviews,
+        penetration testing, third-party integration reviews, and authentication mechanisms (SAML,
+        OIDC, OAuth 2.0, Kerberos). Works closely with engineering and PSIRT teams to assess security
+        risks, build custom review tooling, and guide practical fixes, backed by OSCP+ certification
+        and hands-on red teaming and bug bounty research.
+      </p>
+    </section>
+
+    <section>
+      <h2>Technical Skills</h2>
+      <ul class="skills-list">
+        <li><strong>Product &amp; AppSec:</strong> Threat Modeling, Security Architecture Reviews, Secure Design Reviews, Vulnerability Assessment &amp; Remediation, Web Application VAPT, API Security, Mobile Pentesting (iOS &amp; Android), Thick Client Security, SAST, DAST</li>
+        <li><strong>AI, Cloud &amp; Network:</strong> AI-Based Product &amp; Architecture Security, LLM Red Teaming, Cloud Configuration Reviews, SaaS Security, Container Security, Network Pentesting, Linux, TCP/IP, OSI Model, Wireless Networking</li>
+        <li><strong>Identity &amp; Standards:</strong> SAML, OAuth 2.0, OIDC, Certificate-Based Auth, Kerberos, LDAP, Local Auth, PreAuth, OWASP Top 10, SANS Top 25, MITRE ATT&amp;CK</li>
+        <li><strong>Code &amp; Offensive:</strong> Python, Bash Scripting, C, C++, Web Development, Red Teaming, Security Research, Bug Bounty, Splunk</li>
+      </ul>
+    </section>
+
+    <section>
+      <h2>Professional Experience</h2>
+
+      <div class="job">
+        <div class="job-head">
+          <div class="job-title">Product Security Engineer — Splunk (a Cisco company)</div>
+          <div class="job-meta">Feb 2024 – Present | Hyderabad, India</div>
+        </div>
+        <ul>
+          <li>Conduct threat modeling and security architecture reviews for Splunk products, internal applications, and services.</li>
+          <li>Review AI-based products and their architectures to identify security threats and design-level risks.</li>
+          <li>Assess the security of Splunk integrations with third-party vendor builds.</li>
+          <li>Build custom tools and scripts to make security reviews faster and easier.</li>
+          <li>Work directly with developers to explain security threats, walk through attack scenarios, and recommend mitigations.</li>
+          <li>Review vulnerabilities reported by AppSec Pentest and PSIRT teams and work with developers to fix them.</li>
+        </ul>
+      </div>
+
+      <div class="job">
+        <div class="job-head">
+          <div class="job-title">Product Security Engineer — BMC Software</div>
+          <div class="job-meta">Jan 2023 – Feb 2024 | Pune, India</div>
+        </div>
+        <ul>
+          <li>Deployed enterprise products and conducted threat modeling, SAST, and DAST assessments to identify security vulnerabilities.</li>
+          <li>Performed container security assessments for products delivered over SaaS.</li>
+          <li>Configured and tested multiple authentication mechanisms including SAML, OIDC, OAuth 2.0, certificate-based auth, Kerberos, LDAP, local auth, AR, and PreAuth.</li>
+          <li>Awarded <strong>Security Ranger</strong> by BMC Software for product security contributions.</li>
+        </ul>
+      </div>
+
+      <div class="job">
+        <div class="job-head">
+          <div class="job-title">Cyber Security Consultant — PwC India</div>
+          <div class="job-meta">Apr 2021 – Dec 2022 | Bangalore, India</div>
+        </div>
+        <ul>
+          <li>Conducted network and application security testing across client engagements in the banking and financial services sector.</li>
+          <li>Prepared security assessment and audit reports documenting findings and remediation recommendations.</li>
+          <li>Recognized with the <strong>Star Award</strong> ("Above and Beyond"), <strong>Finding of the Month</strong>, and <strong>CTF Winner</strong> awards.</li>
+        </ul>
+      </div>
+
+      <div class="job">
+        <div class="job-head">
+          <div class="job-title">Security Analyst — Tata Consultancy Services (TCS)</div>
+          <div class="job-meta">Aug 2020 – Mar 2021 | Bhubaneswar, India</div>
+        </div>
+        <ul>
+          <li>Performed web application, mobile application, thick client, and network penetration testing along with cloud configuration reviews.</li>
+          <li>Evaluated applications against OWASP Top 10, SANS Top 25, and the MITRE ATT&amp;CK framework.</li>
+          <li>Received multiple client appreciations for helping teams understand and resolve security findings.</li>
+        </ul>
+      </div>
+    </section>
+
+    <section>
+      <h2>Certifications</h2>
+      <ul>
+        <li><strong>OSCP+ Certified</strong> (OffSec, 2025)</li>
+        <li><strong>LLM Red Teaming</strong> (OffSec)</li>
+      </ul>
+    </section>
+
+    <section>
+      <h2>Achievements, Bug Bounty &amp; Open Source</h2>
+      <ul>
+        <li><strong>Synack Red Team (SRT) Member:</strong> Inducted into <a href="https://acropolis.synack.com/inductees/0xveera/" target="_blank" rel="noopener noreferrer">Synack Acropolis</a> as Top Hacker Hero (Top 50) in 2021.</li>
+        <li><strong>Bugcrowd Top 400 Researcher:</strong> Featured among Most Dedicated Researchers in Q1 &amp; Q2 2019; 268+ validated bugs (<a href="https://bugcrowd.com/akashpawar" target="_blank" rel="noopener noreferrer">Bugcrowd Profile</a>).</li>
+        <li><strong>Bug Bounty &amp; Hall of Fame:</strong> Reported 400+ vulnerabilities across various organizations; acknowledged/rewarded by Google, Facebook, Microsoft, Uber, PayPal, American Express, Binance, Square, Western Union, and Wise (<a href="https://hackerone.com/akashpawar?type=user" target="_blank" rel="noopener noreferrer">HackerOne</a>).</li>
+        <li><strong>Open Source &amp; Technical Writing:</strong> Built <a href="https://github.com/akash-pawar/XSS-Context-Finder" target="_blank" rel="noopener noreferrer">XSS-Context-Finder</a> (JS DOM reflection bookmarklet) and author technical write-ups on <a href="https://medium.com/@0xveera" target="_blank" rel="noopener noreferrer">Medium</a> (HTB Without Metasploit, CORS/CSRF/GraphQL).</li>
+        <li><strong>Competitions &amp; Speaking:</strong> Finalist in TCS HackQuest 4.0 (2019); conducted security workshops and sessions (including OWASP).</li>
+        <li><strong>Security Platforms:</strong> Active on <a href="https://pentesterlab.com/profile/0xveera" target="_blank" rel="noopener noreferrer">PentesterLab</a>, <a href="https://cybertalents.com/members/0xveera/profile" target="_blank" rel="noopener noreferrer">CyberTalents</a>, Hack The Box, and TryHackMe.</li>
+      </ul>
+    </section>
+
+    <section>
+      <h2>Education</h2>
+      <ul>
+        <li><strong>B.E. Computer Science and Engineering</strong> — Dr. Babasaheb Ambedkar Marathwada University, Aurangabad (2020)</li>
+        <li>Higher Secondary (Class XII, Maharashtra State Board, 2016) • Secondary (Class X, Maharashtra State Board, 2014)</li>
+      </ul>
+    </section>
+  </main>
+</body>
+</html>
